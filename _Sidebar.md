@@ -1,5 +1,5 @@
 * Command line usages
-  * Check recent changes
+  * [Check recent changes](https://github.com/cbeauchesne/CampBot/wiki/Check-recent-changes)
   * Clean documents
   * Export documents
   * [Export contributions](https://github.com/cbeauchesne/CampBot/wiki/Export-contributions)
