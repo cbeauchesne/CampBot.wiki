@@ -2,7 +2,7 @@
   * Check recent changes
   * Clean documents
   * Export documents
-  * Export contributions
+  * [Export contributions](https://github.com/cbeauchesne/CampBot/wiki/Export-contributions)
 * Campbot
   * Topoguide wiki
   * Forum
