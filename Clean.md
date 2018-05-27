@@ -1,7 +1,13 @@
 This command line will process all clean processors to objects given by a camptocamp url : 
 
 ```bash
-campbot clean <url>
+campbot clean <url> [--delay=<seconds>]
 ```
 
 <url> is like `https://www.camptocamp.org/routes#w=940468`: all routes associated to waypoint `940468` will be cleaned. 
+
+As it's time consuming, it's preferable to set --delay to a low value, as you will have to validate each modification : 
+
+ ```bash
+campbot clean https://www.camptocamp.org/routes#w=940468 --delay=0.1
+```
