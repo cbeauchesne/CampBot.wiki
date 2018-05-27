@@ -7,5 +7,5 @@
   * Topoguide wiki
   * Forum
 * Python recipes 
-  * Add a rock type
+  * [Add a rock type](https://github.com/cbeauchesne/CampBot/wiki/Add-rock-type)
 
