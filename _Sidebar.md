@@ -1,7 +1,7 @@
 * Command line usages
   * [Check recent changes](https://github.com/cbeauchesne/CampBot/wiki/Check-recent-changes)
   * Clean documents
-  * Export documents
+  * [Export documents](https://github.com/cbeauchesne/CampBot/wiki/Exports)
   * [Export contributions](https://github.com/cbeauchesne/CampBot/wiki/Export-contributions)
 * Campbot
   * Topoguide wiki
