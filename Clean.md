@@ -19,3 +19,7 @@ campbot clean <url> --login=<login> --password=<password> [--delay=<seconds>]
  ```bash
 campbot clean https://www.camptocamp.org/routes#w=940468 --login=rabot --password=fake_pwd --delay=0.1
 ```
+
+## Options
+
+Add `--bbcode`at the end of command line: old BBCode tags will be replaced by markdown equivalent. No more usefull, except for your outings!
