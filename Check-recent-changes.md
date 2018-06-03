@@ -6,5 +6,7 @@ Check that last day modifications pass these tests :
 * and all corrections present in https://www.camptocamp.org/articles/996571
 
 ```batch
-campbot check_rc --login=<login> --password=<password> [--delay=<seconds>]
+campbot check_rc <days> --login=<login> --password=<password> [--delay=<seconds>]
 ```
+
+`<days>`is a number, corresponding to day to check and fix.
