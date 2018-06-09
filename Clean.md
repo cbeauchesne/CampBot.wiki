@@ -1,10 +1,11 @@
 This command line will process all clean processors to objects given by a camptocamp url : 
 
 ```bash
-campbot clean <url> --login=<login> --password=<password> [--delay=<seconds>]
+campbot clean <url> <langs> --login=<login> --password=<password> [--delay=<seconds>]
 ```
 
-`<url>` is like `https://www.camptocamp.org/routes#w=940468`: all routes associated to waypoint `940468` will be cleaned. 
+* `<url>` is like `https://www.camptocamp.org/routes#w=940468`: all routes associated to waypoint `940468` will be cleaned. 
+* `<langs`> is a comma-saprated list of langs, like `fr,de`. Clean procedure will impacts only this langs.
 
 ## Clean processors
 
